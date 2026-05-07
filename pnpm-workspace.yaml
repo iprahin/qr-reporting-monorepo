@@ -1,0 +1,11 @@
+packages:
+  - 'apps/*'
+  - 'libs/*'
+
+onlyBuiltDependencies:
+  - '@nestjs/core'
+  - '@prisma/engines'
+  - 'prisma'
+  - 'esbuild'
+  - 'protobufjs'
+  - 'unrs-resolver'

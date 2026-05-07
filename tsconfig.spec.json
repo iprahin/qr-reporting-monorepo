@@ -1,0 +1,15 @@
+{
+	"extends": "./tsconfig.json",
+	"compilerOptions": {
+		"types": ["node", "jest"],
+		"noEmit": true
+	},
+	"include": [
+		"apps/**/*.spec.ts",
+		"apps/**/*.e2e-spec.ts",
+		"libs/**/*.spec.ts",
+		"libs/**/*.e2e-spec.ts",
+		"test/**/*.ts",
+		"test/*.ts"
+	]
+}
