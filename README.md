@@ -280,7 +280,7 @@ _.integration-spec.ts
 
 ---
 
-# 19. `.gitignore`
+# `.gitignore`
 
 node_modules
 dist
@@ -296,7 +296,8 @@ coverage
 
 generated/prisma
 
-20. .env.example
+# .env.example
+
     NODE_ENV=development
 
 DATABASE_URL=postgresql://app:app@localhost:5433/rental_crm?schema=public
@@ -313,3 +314,25 @@ TELEGRAM_DEFAULT_CHAT_ID=PASTE_DEV_CHAT_ID_HERE
 
 OTEL_ENABLED=false
 OTEL_EXPORTER_OTLP_ENDPOINT=http://localhost:4318
+
+## Swagger / OpenAPI
+
+Swagger UI is available when `SWAGGER_ENABLED=true`.
+
+```txt
+http://localhost:3000/docs
+```
+
+OpenAPI JSON:
+
+http://localhost:3000/docs/json
+
+Public report endpoint requires:
+
+Idempotency-Key: unique-client-generated-key
+
+Admin endpoints require:
+
+X-Admin-Token: secret
+
+In real production, keep Swagger disabled or protect it behind authentication.
